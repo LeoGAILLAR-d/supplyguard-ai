@@ -24,10 +24,10 @@ export default function Settings() {
   const fileInputs = useRef<Partial<Record<DatasetKey, HTMLInputElement | null>>>({});
 
   useEffect(() => setForm(settings), [settings]);
-  const dirty = form.storeName !== settings.storeName || form.storeLocation !== settings.storeLocation || form.managerName !== settings.managerName;
+  const dirty = form.storeName !== settings.storeName || form.storeLocation !== settings.storeLocation || form.managerName !== settings.managerName || (form.geminiApiKey ?? '') !== (settings.geminiApiKey ?? '');
 
   const save = () => {
-    updateSettings({ storeName: form.storeName.trim() || settings.storeName, storeLocation: form.storeLocation.trim() || settings.storeLocation, managerName: form.managerName.trim() });
+    updateSettings({ storeName: form.storeName.trim() || settings.storeName, storeLocation: form.storeLocation.trim() || settings.storeLocation, managerName: form.managerName.trim(), geminiApiKey: form.geminiApiKey?.trim() || undefined });
     notify({ tone: 'success', title: 'Settings saved' });
   };
 
@@ -88,6 +88,9 @@ export default function Settings() {
             </Field>
             <Field label="Manager name">
               <input className={inputCls} value={form.managerName} onChange={(e) => setForm({ ...form, managerName: e.target.value })} placeholder="Store Manager" />
+            </Field>
+            <Field label="Gemini API key (optional)">
+              <input className={inputCls} type="password" autoComplete="off" value={form.geminiApiKey ?? ''} onChange={(e) => setForm({ ...form, geminiApiKey: e.target.value })} placeholder="Leave empty to use only the local rule engine" />
             </Field>
             <div className="flex justify-end gap-2">
               <Button variant="secondary" disabled={!dirty} onClick={() => setForm(settings)}>

@@ -5,7 +5,7 @@ import { crossValidate, DatasetError, fetchDatasetText, PARSERS } from '../servi
 import { assessProducts } from '../services/inventoryAnalysis';
 import { assessRoutes, assessSuppliers, computeAlertImpacts } from '../services/routeAnalysis';
 import { buildViews, hasMoreAlternatives, viewKey } from '../services/recommendationService';
-import { analysisProvider } from '../services/providers';
+import { getAnalysisProvider } from '../services/providers';
 import { clearAppStorage, loadJSON, removeKey, saveJSON } from '../utils/storage';
 import { nowLocalIso } from '../utils/format';
 import type {
@@ -163,8 +163,8 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
   const alertImpacts = useMemo(() => computeAlertImpacts(datasets.alerts, datasets.routes, datasets.suppliers), [datasets]);
 
   // ----- analysis -----
-  const latestInput = useRef({ datasets, referenceDate });
-  latestInput.current = { datasets, referenceDate };
+  const latestInput = useRef({ datasets, referenceDate, geminiApiKey: settings.geminiApiKey });
+  latestInput.current = { datasets, referenceDate, geminiApiKey: settings.geminiApiKey };
 
   const runAnalysis = useCallback(
     async ({ animated = true }: { animated?: boolean } = {}) => {
@@ -177,8 +177,8 @@ export function AppDataProvider({ children }: { children: ReactNode }) {
             await new Promise((r) => window.setTimeout(r, STEP_MS));
           }
         }
-        const { datasets: d, referenceDate: ref } = latestInput.current;
-        const result = await analysisProvider.analyze({ ...d, referenceDate: ref });
+        const { datasets: d, referenceDate: ref, geminiApiKey } = latestInput.current;
+        const result = await getAnalysisProvider(geminiApiKey).analyze({ ...d, referenceDate: ref });
         setAnalysis(result);
         setAnalysisStale(false);
         return result;

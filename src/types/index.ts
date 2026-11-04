@@ -28,4 +28,6 @@ export interface AppSettings {
   storeLocation: string;
   managerName: string;
   referenceDateMode: 'dataset' | 'today';
+  /** Optional Gemini API key; when set, the daily briefing is written by Gemini. Stored only in localStorage. */
+  geminiApiKey?: string;
 }
