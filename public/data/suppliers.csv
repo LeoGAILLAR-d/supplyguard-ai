@@ -1,0 +1,8 @@
+supplier_id,supplier_name,category,district,map_x,map_y,primary_route_id,supplied_product_ids,lead_time_hours,reliability_pct,contact_phone
+SUP-A,Kyiv Fresh Produce,Fruit & Vegetables,Brovary (east),880,250,R01,P001;P002;P003;P004;P005;P006;P007,6,94,+380 44 555 0101
+SUP-B,Dnipro Valley Agro,Fruit & Vegetables,Obukhiv (south),480,660,R02,P001;P003;P006;P008;P009;P010,8,90,+380 44 555 0102
+SUP-C,Zoloty Kolos Bakery,Bakery,Boryspil (south-east),900,560,R03,P011;P012;P013,4,96,+380 44 555 0103
+SUP-D,Polissia Dairy,Dairy & Eggs,Irpin (north-west),120,120,R04,P014;P015;P016;P017;P018;P019;P021,6,93,+380 44 555 0104
+SUP-E,UkrGrocery Distribution,Grocery & Beverages,Zhytomyr highway (west),60,420,R05,P022;P023;P024;P025;P026;P027;P028;P029,24,97,+380 44 555 0105
+SUP-F,Borodianka Meat & Poultry,Meat & Poultry,Borodianka (north-west),150,40,R06,P020;P021;P030,8,91,+380 44 555 0106
+SUP-G,Vyshhorod Bakery,Bakery,Vyshhorod (north),470,60,R07,P011;P012,5,88,+380 44 555 0107

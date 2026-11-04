@@ -1,0 +1,9 @@
+route_id,route_name,supplier_id,origin,destination,waypoints,distance_km,normal_duration_min,next_departure,alternative_route_id,is_alternative
+R01,Brovary – Left Bank – Store,SUP-A,Kyiv Fresh Produce depot (Brovary),Kashtan Market #7,880 250;720 280;620 320;500 350;430 360,31,70,07:30,,false
+R02,Obukhiv – Southern Approach – Store,SUP-B,Dnipro Valley Agro warehouse (Obukhiv),Kashtan Market #7,480 660;470 540;450 440;430 360,47,85,08:00,,false
+R03,Boryspil Highway – Store,SUP-C,Zoloty Kolos bakery (Boryspil),Kashtan Market #7,900 560;760 500;640 430;520 390;430 360,38,75,05:45,,false
+R04,Irpin – Northwest Corridor – Store,SUP-D,Polissia Dairy plant (Irpin),Kashtan Market #7,120 120;250 230;360 320;430 360,29,60,06:30,,false
+R05,Zhytomyr Highway – Store,SUP-E,UkrGrocery central warehouse,Kashtan Market #7,60 420;250 390;430 360,42,80,10:00,,false
+R06,Borodianka – Northern Corridor – Store,SUP-F,Borodianka Meat & Poultry farm,Kashtan Market #7,150 40;300 180;430 360,58,95,06:00,R06B,false
+R06B,Borodianka – Western Bypass – Store,SUP-F,Borodianka Meat & Poultry farm,Kashtan Market #7,150 40;100 260;240 330;430 360,71,120,06:00,,true
+R07,Vyshhorod – Northern Embankment – Store,SUP-G,Vyshhorod Bakery,Kashtan Market #7,470 60;455 210;430 360,22,50,05:30,,false

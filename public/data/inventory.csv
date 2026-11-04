@@ -1,0 +1,31 @@
+product_id,product_name,category,current_stock,minimum_stock,maximum_stock,unit,expiration_date,supplier_id,unit_price_uah,shelf_location
+P001,Bananas (Ecuador),Fruit & Vegetables,12,30,120,kg,2026-11-12,SUP-A,64.90,FV-01
+P002,Golden Apples (Ukraine),Fruit & Vegetables,85,40,150,kg,2026-11-25,SUP-A,42.50,FV-02
+P003,Greenhouse Tomatoes,Fruit & Vegetables,22,25,80,kg,2026-11-13,SUP-A,119.00,FV-03
+P004,Cucumbers,Fruit & Vegetables,46,20,90,kg,2026-11-12,SUP-A,89.90,FV-03
+P005,Oranges,Fruit & Vegetables,64,30,110,kg,2026-11-26,SUP-A,74.90,FV-01
+P006,Carrots,Fruit & Vegetables,70,30,140,kg,2026-12-01,SUP-B,24.90,FV-05
+P007,Iceberg Lettuce,Fruit & Vegetables,22,10,40,pcs,2026-11-10,SUP-A,54.00,FV-04
+P008,Potatoes,Fruit & Vegetables,280,100,250,kg,2026-12-20,SUP-B,21.90,FV-06
+P009,Onions,Fruit & Vegetables,90,40,160,kg,2026-12-15,SUP-B,19.90,FV-06
+P010,White Cabbage,Fruit & Vegetables,55,25,100,kg,2026-11-30,SUP-B,17.50,FV-05
+P011,White Bread Loaf 500 g,Bakery,14,40,120,pcs,2026-11-07,SUP-C,32.90,BK-01
+P012,Rye Bread 400 g,Bakery,38,35,90,pcs,2026-11-12,SUP-C,36.50,BK-01
+P013,Butter Croissants (4 pcs),Bakery,20,10,50,pack,2026-11-05,SUP-C,89.00,BK-02
+P014,Milk 2.5% 900 ml,Dairy & Eggs,140,60,200,pcs,2026-11-09,SUP-D,41.90,DY-01
+P015,Natural Yogurt 300 g,Dairy & Eggs,75,30,60,pcs,2026-11-06,SUP-D,38.40,DY-02
+P016,Kefir 1% 900 ml,Dairy & Eggs,48,25,90,pcs,2026-11-14,SUP-D,39.90,DY-01
+P017,Hard Cheese 45%,Dairy & Eggs,18,10,40,kg,2026-12-28,SUP-D,449.00,DY-04
+P018,Butter 82% 200 g,Dairy & Eggs,60,30,100,pcs,2026-12-10,SUP-D,94.90,DY-03
+P019,Sour Cream 20% 350 g,Dairy & Eggs,26,20,60,pcs,2026-11-10,SUP-D,44.90,DY-02
+P020,Chicken Breast Fillet,Meat & Poultry,28,35,100,kg,2026-11-08,SUP-F,229.00,MT-01
+P021,Chicken Eggs C1 (10 pcs),Dairy & Eggs,160,80,220,pack,2026-11-28,SUP-F,62.90,DY-05
+P022,Long-Grain Rice 1 kg,Grocery,420,80,250,pcs,2027-09-30,SUP-E,71.90,GR-03
+P023,Spaghetti 500 g,Grocery,180,60,260,pcs,2027-06-15,SUP-E,46.90,GR-04
+P024,Buckwheat 1 kg,Grocery,50,60,200,pcs,2027-05-20,SUP-E,58.90,GR-03
+P025,Sunflower Oil 1 L,Grocery,95,40,160,pcs,2027-04-01,SUP-E,78.50,GR-06
+P026,Sugar 1 kg,Grocery,130,50,200,pcs,2027-10-01,SUP-E,39.90,GR-05
+P027,Wheat Flour 2 kg,Grocery,72,30,120,pcs,2027-03-15,SUP-E,52.90,GR-05
+P028,Still Water 1.5 L,Beverages,380,150,400,pcs,2027-11-01,SUP-E,19.90,BV-01
+P029,Sparkling Mineral Water 0.5 L,Beverages,210,100,300,pcs,2027-08-01,SUP-E,24.50,BV-01
+P030,Minced Pork & Beef,Meat & Poultry,24,15,50,kg,2026-11-07,SUP-F,189.00,MT-02
