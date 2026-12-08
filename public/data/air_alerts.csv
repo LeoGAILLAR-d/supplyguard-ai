@@ -1,0 +1,6 @@
+alert_id,location,status,severity,affected_supplier_id,affected_route_id,start_time,end_time,zone_x,zone_y,zone_radius,description
+A001,Brovary eastern approach (simulated zone),ACTIVE,HIGH,SUP-A,R01,2026-11-04T06:40,,760,270,70,Simulated high-severity alert covering the eastern approach used by Route R01.
+A002,Boryspil highway corridor (simulated zone),ACTIVE,MEDIUM,SUP-C,R03,2026-11-04T07:15,,730,480,60,Simulated medium-severity alert along the Boryspil highway corridor.
+A003,Irpin – Bucha corridor (simulated zone),ACTIVE,HIGH,SUP-F,R06,2026-11-04T05:55,,310,170,50,Simulated high-severity alert on the north-western corridor used by Route R06.
+A004,Obukhiv southern approach (simulated zone),INACTIVE,MEDIUM,SUP-B,R02,2026-11-04T01:20,2026-11-04T03:05,470,560,55,Simulated alert on the southern approach. Ended overnight.
+A005,Zhytomyr highway western approach (simulated zone),INACTIVE,LOW,SUP-E,R05,2026-11-03T22:10,2026-11-03T23:40,170,405,45,Simulated low-severity alert on the western highway approach. Ended yesterday evening.
