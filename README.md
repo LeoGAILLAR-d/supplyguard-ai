@@ -6,6 +6,14 @@ The app combines supermarket inventory data with **simulated** air raid alerts t
 
 > **Disclaimer:** This application is a demonstration prototype. All inventory, supplier, delivery and air raid alert information is simulated. No real orders, deliveries or safety decisions are executed. The "AI" is a deterministic rule-based engine. No language model or external API is used.
 
+## Screenshots
+
+![Dashboard](docs/dashboard.jpg)
+
+| AI recommendations | Air raid alerts |
+|---|---|
+| ![Recommendations](docs/recommendations.jpg) | ![Air raid alerts](docs/air-raid-alerts.jpg) |
+
 ## Running locally
 
 Requires Node.js 18+ (developed with Node 24 LTS).
